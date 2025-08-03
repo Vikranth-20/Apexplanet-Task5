@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+main {
+    padding: 2rem;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+form {
+    margin-top: 1rem;
+}
+input[type="text"] {
+    padding: 0.5rem;
+    margin-right: 0.5rem;
+}
+button {
+    padding: 0.5rem 1rem;
+}
+.animated-btn {
+    transition: transform 0.2s ease;
+}
+.animated-btn:hover {
+    transform: scale(1.1);
+}
+@media (max-width: 600px) {
+    body {
+        background-color: #eef;
+    }
+}
